@@ -1,4 +1,4 @@
-public class ParesDeUmACemExerc39E41 {
+public class ParesDeUmACemExerc39E40 {
     public static void main(String[] args) {
         System.out.println("----- Números pares de 1 até 100 -----");
         for(int cont = 2; cont <= 100; cont+=2){
